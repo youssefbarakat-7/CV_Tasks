@@ -1,0 +1,6 @@
+{
+  "bayer_pattern": "RGGB",
+  "bit_depth": 12,
+  "black_level": 64.0,
+  "reference_jpeg": "sample_03_color_stripes_ref.jpg"
+}

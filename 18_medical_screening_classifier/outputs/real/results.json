@@ -1,0 +1,2806 @@
+{
+  "binary_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.84,
+    "precision": 0.814,
+    "recall_sensitivity": 0.985,
+    "specificity": 0.55,
+    "f1_score": 0.8914,
+    "roc_auc": 0.9378,
+    "pr_auc": 0.9561,
+    "confusion_matrix": {
+      "tn": 55,
+      "fp": 45,
+      "fn": 3,
+      "tp": 197
+    }
+  },
+  "stratified_by_subtype": {
+    "NORMAL": {
+      "count": 100,
+      "expected_binary": "NORMAL",
+      "binary_correct": 55,
+      "binary_accuracy": 0.55,
+      "metric_label": "Specificity",
+      "mean_p_abnormal": 0.4389,
+      "subtype_accuracy": 0.6
+    },
+    "BACTERIAL_PNEUMONIA": {
+      "count": 100,
+      "expected_binary": "ABNORMAL",
+      "binary_correct": 97,
+      "binary_accuracy": 0.97,
+      "metric_label": "Sensitivity (Recall)",
+      "mean_p_abnormal": 0.9662,
+      "subtype_accuracy": 0.88
+    },
+    "VIRAL_PNEUMONIA": {
+      "count": 100,
+      "expected_binary": "ABNORMAL",
+      "binary_correct": 100,
+      "binary_accuracy": 1.0,
+      "metric_label": "Sensitivity (Recall)",
+      "mean_p_abnormal": 0.9965,
+      "subtype_accuracy": 0.83
+    }
+  },
+  "subtype_3class": {
+    "labels": [
+      "NORMAL",
+      "BACTERIAL_PNEUMONIA",
+      "VIRAL_PNEUMONIA"
+    ],
+    "accuracy": 0.77,
+    "macro_f1": 0.7668,
+    "confusion_matrix": [
+      [
+        60,
+        18,
+        22
+      ],
+      [
+        4,
+        88,
+        8
+      ],
+      [
+        0,
+        17,
+        83
+      ]
+    ]
+  },
+  "test_predictions": [
+    {
+      "filename": "test/bacterial_pneumonia_001.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_002.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9998,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_003.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_004.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_005.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9998,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_006.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_007.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_008.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9866,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_009.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_010.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_011.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9997,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_012.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_013.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9998,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_014.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9993,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_015.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9954,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_016.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_017.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_018.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_019.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9995,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_020.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_021.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_022.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_023.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_024.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_025.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_026.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_027.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9854,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_028.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_029.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9998,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_030.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_031.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9968,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_032.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.05,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "NORMAL",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/bacterial_pneumonia_033.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_034.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9954,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_035.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_036.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_037.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.8237,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_038.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_039.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_040.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_041.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9993,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_042.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_043.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_044.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.99,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_045.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.083,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "NORMAL",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/bacterial_pneumonia_046.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9996,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_047.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_048.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_049.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_050.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_051.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9954,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_052.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_053.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_054.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_055.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1136,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "NORMAL",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/bacterial_pneumonia_056.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_057.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9945,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_058.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_059.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_060.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_061.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_062.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9996,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_063.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9995,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_064.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9947,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_065.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9359,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_066.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9359,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_067.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_068.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_069.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_070.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9969,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_071.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_072.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_073.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_074.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_075.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_076.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9771,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_077.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_078.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_079.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9945,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_080.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9892,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_081.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_082.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_083.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_084.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9971,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_085.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9998,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_086.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9995,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_087.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_088.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_089.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_090.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_091.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_092.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9178,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_093.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_094.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_095.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_096.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.996,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_097.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_098.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9696,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_099.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/bacterial_pneumonia_100.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9102,
+      "true_subtype": "BACTERIAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_001.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1116,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_002.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0004,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_003.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0687,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_004.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1469,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_005.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1952,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_006.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9987,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_007.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1186,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_008.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_009.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0039,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_010.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0449,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_011.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9849,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_012.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0849,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_013.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0043,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_014.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9434,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_015.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.028,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_016.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0008,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_017.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.5632,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_018.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0362,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_019.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.7744,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_020.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0008,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_021.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0001,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_022.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.001,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_023.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0029,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_024.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0451,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_025.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_026.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_027.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_028.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_029.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.4229,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_030.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.999,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_031.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.6458,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_032.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.2054,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_033.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0004,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_034.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0006,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_035.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.5027,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_036.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.999,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_037.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1607,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_038.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0518,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_039.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9452,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_040.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0109,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_041.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0105,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_042.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9954,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_043.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0082,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_044.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_045.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0031,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_046.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.6818,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_047.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0008,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_048.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.7476,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_049.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0039,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_050.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.8389,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_051.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.5917,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_052.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1953,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_053.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1953,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_054.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.8658,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_055.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9948,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_056.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0036,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_057.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.2718,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_058.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0003,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_059.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0001,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_060.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0129,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_061.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.3449,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_062.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9482,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_063.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0384,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_064.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0014,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_065.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9686,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_066.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9147,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_067.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.8975,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_068.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.8975,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_069.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.7338,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_070.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9955,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_071.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.86,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_072.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_073.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9629,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_074.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_075.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9964,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_076.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_077.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_078.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9995,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_079.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9849,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_080.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1597,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_081.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9994,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_082.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.1459,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_083.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.999,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_084.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9967,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_085.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9995,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_086.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.895,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_087.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0495,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_088.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9678,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_089.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0034,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_090.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0053,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_091.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.6075,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_092.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9892,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_093.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.6002,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_094.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0027,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_095.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9939,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_096.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0527,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_097.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0003,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_098.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.4004,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/normal_099.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9551,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": false
+    },
+    {
+      "filename": "test/normal_100.jpg",
+      "true_binary": "NORMAL",
+      "pred_binary": "NORMAL",
+      "p_abnormal": 0.0001,
+      "true_subtype": "NORMAL",
+      "pred_subtype": "NORMAL",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_001.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9912,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_002.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.8931,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_003.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_004.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_005.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_006.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9981,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_007.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_008.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_009.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_010.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9995,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_011.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_012.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_013.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9992,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_014.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_015.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_016.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_017.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_018.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_019.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_020.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9998,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_021.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9988,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_022.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9996,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_023.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_024.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9996,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_025.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_026.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_027.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_028.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_029.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9995,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_030.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_031.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_032.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_033.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_034.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_035.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_036.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_037.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_038.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_039.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.974,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_040.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_041.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_042.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_043.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_044.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9993,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_045.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9993,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_046.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_047.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_048.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_049.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9998,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_050.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_051.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_052.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_053.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_054.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_055.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_056.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9937,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_057.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_058.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9986,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_059.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_060.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_061.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_062.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_063.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_064.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9995,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_065.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_066.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.978,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_067.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_068.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_069.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9996,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_070.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_071.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9998,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_072.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.8842,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_073.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_074.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_075.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_076.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_077.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9988,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_078.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_079.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9782,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_080.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9997,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_081.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9983,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_082.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_083.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9996,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_084.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_085.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_086.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9963,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_087.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9997,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_088.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_089.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9999,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "BACTERIAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_090.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_091.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9998,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_092.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_093.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9818,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_094.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_095.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_096.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_097.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_098.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_099.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 1.0,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    },
+    {
+      "filename": "test/viral_pneumonia_100.jpg",
+      "true_binary": "ABNORMAL",
+      "pred_binary": "ABNORMAL",
+      "p_abnormal": 0.9996,
+      "true_subtype": "VIRAL_PNEUMONIA",
+      "pred_subtype": "VIRAL_PNEUMONIA",
+      "correct_binary": true
+    }
+  ],
+  "train_summary": {
+    "train_images": 900,
+    "test_images": 300,
+    "train_normal": 300,
+    "train_abnormal": 600,
+    "imbalance_ratio_abn_to_norm": 2.0,
+    "bce_pos_weight": 0.5,
+    "epochs": 25,
+    "loss_trace": [
+      {
+        "epoch": 1,
+        "loss": 0.2952
+      },
+      {
+        "epoch": 5,
+        "loss": 0.0851
+      },
+      {
+        "epoch": 10,
+        "loss": 0.0478
+      },
+      {
+        "epoch": 15,
+        "loss": 0.0323
+      },
+      {
+        "epoch": 25,
+        "loss": 0.0239
+      }
+    ]
+  }
+}

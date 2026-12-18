@@ -1,0 +1,13 @@
+sheet,score,total,percentage,needs_manual_review,flagged_questions
+student_01.png,20,20,100.0,False,
+student_02.png,19,20,95.0,False,
+student_03.png,18,20,90.0,False,
+student_04.png,17,20,85.0,False,
+student_05.png,16,20,80.0,False,
+student_06.png,15,20,75.0,False,
+student_07.png,14,20,70.0,False,
+student_08.png,13,20,65.0,False,
+student_09.png,11,20,55.0,False,
+student_10.png,15,20,75.0,True,Q4;Q15
+student_11.png,15,20,75.0,True,Q8
+student_12.png,12,20,60.0,True,Q3;Q17

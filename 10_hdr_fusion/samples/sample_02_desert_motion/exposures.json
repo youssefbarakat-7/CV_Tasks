@@ -1,0 +1,22 @@
+[
+  {
+    "file": "frame_00_0.03125s.png",
+    "exposure_s": 0.03125
+  },
+  {
+    "file": "frame_01_0.125s.png",
+    "exposure_s": 0.125
+  },
+  {
+    "file": "frame_02_0.5s.png",
+    "exposure_s": 0.5
+  },
+  {
+    "file": "frame_03_2s.png",
+    "exposure_s": 2.0
+  },
+  {
+    "file": "frame_04_8s.png",
+    "exposure_s": 8.0
+  }
+]

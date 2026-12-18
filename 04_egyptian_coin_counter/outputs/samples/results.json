@@ -1,0 +1,294 @@
+{
+  "results": [
+    {
+      "image": "samples\\sample_01_mixed_standard.png",
+      "ref_mode": "rect",
+      "ref_width_mm": 50.0,
+      "pixels_per_mm": 10.06,
+      "use_color_check": true,
+      "coin_count": 7,
+      "counts": {
+        "1 EGP": 3,
+        "50 PT": 2,
+        "25 PT": 2
+      },
+      "total_egp": 4.5,
+      "coins": [
+        {
+          "x": 466,
+          "y": 177,
+          "radius_px": 117,
+          "diameter_mm": 23.26,
+          "label": "50 PT",
+          "value_egp": 0.5,
+          "color_class": "gold",
+          "s_inner": 187.9,
+          "s_outer": 188.3
+        },
+        {
+          "x": 190,
+          "y": 199,
+          "radius_px": 116,
+          "diameter_mm": 23.06,
+          "label": "50 PT",
+          "value_egp": 0.5,
+          "color_class": "gold",
+          "s_inner": 188.7,
+          "s_outer": 189.1
+        },
+        {
+          "x": 793,
+          "y": 203,
+          "radius_px": 128,
+          "diameter_mm": 25.45,
+          "label": "1 EGP",
+          "value_egp": 1.0,
+          "color_class": "bimetallic",
+          "s_inner": 188.4,
+          "s_outer": 5.3
+        },
+        {
+          "x": 1051,
+          "y": 309,
+          "radius_px": 129,
+          "diameter_mm": 25.65,
+          "label": "1 EGP",
+          "value_egp": 1.0,
+          "color_class": "bimetallic",
+          "s_inner": 188.3,
+          "s_outer": 5.3
+        },
+        {
+          "x": 673,
+          "y": 435,
+          "radius_px": 107,
+          "diameter_mm": 21.27,
+          "label": "25 PT",
+          "value_egp": 0.25,
+          "color_class": "silver",
+          "s_inner": 5.0,
+          "s_outer": 5.3
+        },
+        {
+          "x": 880,
+          "y": 592,
+          "radius_px": 127,
+          "diameter_mm": 25.25,
+          "label": "1 EGP",
+          "value_egp": 1.0,
+          "color_class": "bimetallic",
+          "s_inner": 187.9,
+          "s_outer": 5.3
+        },
+        {
+          "x": 681,
+          "y": 765,
+          "radius_px": 107,
+          "diameter_mm": 21.27,
+          "label": "25 PT",
+          "value_egp": 0.25,
+          "color_class": "silver",
+          "s_inner": 5.1,
+          "s_outer": 5.3
+        }
+      ]
+    },
+    {
+      "image": "samples\\sample_02_card_scale.png",
+      "ref_mode": "rect",
+      "ref_width_mm": 85.6,
+      "pixels_per_mm": 7.535,
+      "use_color_check": true,
+      "coin_count": 9,
+      "counts": {
+        "1 EGP": 2,
+        "50 PT": 4,
+        "25 PT": 3
+      },
+      "total_egp": 4.75,
+      "coins": [
+        {
+          "x": 622,
+          "y": 124,
+          "radius_px": 83,
+          "diameter_mm": 22.03,
+          "label": "25 PT",
+          "value_egp": 0.25,
+          "color_class": "silver",
+          "s_inner": 5.0,
+          "s_outer": 5.3
+        },
+        {
+          "x": 338,
+          "y": 195,
+          "radius_px": 96,
+          "diameter_mm": 25.48,
+          "label": "1 EGP",
+          "value_egp": 1.0,
+          "color_class": "bimetallic",
+          "s_inner": 188.8,
+          "s_outer": 5.3
+        },
+        {
+          "x": 122,
+          "y": 197,
+          "radius_px": 84,
+          "diameter_mm": 22.3,
+          "label": "25 PT",
+          "value_egp": 0.25,
+          "color_class": "silver",
+          "s_inner": 5.0,
+          "s_outer": 5.3
+        },
+        {
+          "x": 517,
+          "y": 285,
+          "radius_px": 87,
+          "diameter_mm": 23.09,
+          "label": "50 PT",
+          "value_egp": 0.5,
+          "color_class": "gold",
+          "s_inner": 187.7,
+          "s_outer": 188.1
+        },
+        {
+          "x": 908,
+          "y": 343,
+          "radius_px": 95,
+          "diameter_mm": 25.22,
+          "label": "1 EGP",
+          "value_egp": 1.0,
+          "color_class": "bimetallic",
+          "s_inner": 188.9,
+          "s_outer": 5.8
+        },
+        {
+          "x": 1112,
+          "y": 343,
+          "radius_px": 87,
+          "diameter_mm": 23.09,
+          "label": "50 PT",
+          "value_egp": 0.5,
+          "color_class": "gold",
+          "s_inner": 187.9,
+          "s_outer": 188.2
+        },
+        {
+          "x": 155,
+          "y": 392,
+          "radius_px": 85,
+          "diameter_mm": 22.56,
+          "label": "25 PT",
+          "value_egp": 0.25,
+          "color_class": "silver",
+          "s_inner": 5.0,
+          "s_outer": 5.3
+        },
+        {
+          "x": 843,
+          "y": 692,
+          "radius_px": 88,
+          "diameter_mm": 23.36,
+          "label": "50 PT",
+          "value_egp": 0.5,
+          "color_class": "gold",
+          "s_inner": 188.1,
+          "s_outer": 188.5
+        },
+        {
+          "x": 1108,
+          "y": 728,
+          "radius_px": 87,
+          "diameter_mm": 23.09,
+          "label": "50 PT",
+          "value_egp": 0.5,
+          "color_class": "gold",
+          "s_inner": 187.5,
+          "s_outer": 187.9
+        }
+      ]
+    },
+    {
+      "image": "samples\\sample_03_color_tiebreak.png",
+      "ref_mode": "rect",
+      "ref_width_mm": 50.0,
+      "pixels_per_mm": 10.06,
+      "use_color_check": true,
+      "coin_count": 6,
+      "counts": {
+        "1 EGP": 2,
+        "50 PT": 2,
+        "25 PT": 2
+      },
+      "total_egp": 3.5,
+      "coins": [
+        {
+          "x": 1065,
+          "y": 147,
+          "radius_px": 106,
+          "diameter_mm": 21.07,
+          "label": "25 PT",
+          "value_egp": 0.25,
+          "color_class": "silver",
+          "s_inner": 5.1,
+          "s_outer": 5.3
+        },
+        {
+          "x": 443,
+          "y": 169,
+          "radius_px": 117,
+          "diameter_mm": 23.26,
+          "label": "50 PT",
+          "value_egp": 0.5,
+          "color_class": "gold",
+          "s_inner": 188.7,
+          "s_outer": 189.2
+        },
+        {
+          "x": 169,
+          "y": 223,
+          "radius_px": 113,
+          "diameter_mm": 22.47,
+          "label": "25 PT",
+          "value_egp": 0.25,
+          "color_class": "silver",
+          "s_inner": 5.1,
+          "s_outer": 5.3
+        },
+        {
+          "x": 694,
+          "y": 259,
+          "radius_px": 119,
+          "diameter_mm": 23.66,
+          "label": "50 PT",
+          "value_egp": 0.5,
+          "color_class": "gold",
+          "s_inner": 188.2,
+          "s_outer": 188.6
+        },
+        {
+          "x": 909,
+          "y": 446,
+          "radius_px": 129,
+          "diameter_mm": 25.65,
+          "label": "1 EGP",
+          "value_egp": 1.0,
+          "color_class": "bimetallic",
+          "s_inner": 188.2,
+          "s_outer": 5.3
+        },
+        {
+          "x": 1010,
+          "y": 754,
+          "radius_px": 123,
+          "diameter_mm": 24.45,
+          "label": "1 EGP",
+          "value_egp": 1.0,
+          "color_class": "bimetallic",
+          "s_inner": 188.1,
+          "s_outer": 5.3
+        }
+      ]
+    }
+  ]
+}

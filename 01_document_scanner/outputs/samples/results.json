@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "image": "samples\\sample_01_textbook_page.png",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 737,
+      "output_height": 650,
+      "corners": [
+        [
+          295.2,
+          110.4
+        ],
+        [
+          835.2,
+          145.2
+        ],
+        [
+          944.4,
+          789.6
+        ],
+        [
+          205.2,
+          745.2
+        ]
+      ]
+    },
+    {
+      "image": "samples\\sample_02_id_card.png",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 768,
+      "output_height": 459,
+      "corners": [
+        [
+          249.6,
+          240.0
+        ],
+        [
+          925.2,
+          165.6
+        ],
+        [
+          979.2,
+          625.2
+        ],
+        [
+          210.0,
+          694.8
+        ]
+      ]
+    },
+    {
+      "image": "samples\\sample_03_shadow_document.png",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 697,
+      "output_height": 686,
+      "corners": [
+        [
+          274.8,
+          129.6
+        ],
+        [
+          819.6,
+          94.8
+        ],
+        [
+          934.8,
+          775.2
+        ],
+        [
+          235.2,
+          814.8
+        ]
+      ]
+    }
+  ]
+}

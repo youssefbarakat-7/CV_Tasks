@@ -1,0 +1,5 @@
+{
+  "bayer_pattern": "RGGB",
+  "bit_depth": 14,
+  "black_level": 0
+}

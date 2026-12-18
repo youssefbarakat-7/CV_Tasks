@@ -1,0 +1,214 @@
+{
+  "results": [
+    {
+      "image": "sample_01_futsal_broadcast.png",
+      "court_type": "futsal",
+      "detection_method": "hough-template",
+      "detected_corners": [
+        [
+          256.0,
+          195.0
+        ],
+        [
+          1037.6,
+          195.0
+        ],
+        [
+          1188.0,
+          585.0
+        ],
+        [
+          98.5,
+          585.0
+        ]
+      ],
+      "projected_points": [
+        {
+          "label": "P1",
+          "kind": "player",
+          "src_px": [
+            439.3,
+            303.5
+          ],
+          "tac_px": [
+            259.5,
+            189.8
+          ],
+          "court_m": [
+            10.47,
+            6.99
+          ]
+        },
+        {
+          "label": "P2",
+          "kind": "player",
+          "src_px": [
+            597.6,
+            407.1
+          ],
+          "tac_px": [
+            410.1,
+            299.7
+          ],
+          "court_m": [
+            18.01,
+            12.49
+          ]
+        },
+        {
+          "label": "P3",
+          "kind": "player",
+          "src_px": [
+            804.9,
+            286.5
+          ],
+          "tac_px": [
+            598.9,
+            169.7
+          ],
+          "court_m": [
+            27.44,
+            5.99
+          ]
+        },
+        {
+          "label": "P4",
+          "kind": "player",
+          "src_px": [
+            958.7,
+            428.1
+          ],
+          "tac_px": [
+            710.2,
+            319.7
+          ],
+          "court_m": [
+            33.01,
+            13.49
+          ]
+        },
+        {
+          "label": "Ball",
+          "kind": "ball",
+          "src_px": [
+            678.8,
+            348.3
+          ],
+          "tac_px": [
+            479.6,
+            239.8
+          ],
+          "court_m": [
+            21.48,
+            9.49
+          ]
+        }
+      ]
+    },
+    {
+      "image": "sample_02_basketball_stands.png",
+      "court_type": "basketball",
+      "detection_method": "hough-template",
+      "detected_corners": [
+        [
+          294.5,
+          177.2
+        ],
+        [
+          1064.7,
+          217.9
+        ],
+        [
+          1155.8,
+          613.0
+        ],
+        [
+          125.1,
+          541.6
+        ]
+      ],
+      "projected_points": [
+        {
+          "label": "P1",
+          "kind": "player",
+          "src_px": [
+            436.6,
+            275.7
+          ],
+          "tac_px": [
+            230.8,
+            175.3
+          ],
+          "court_m": [
+            6.33,
+            4.47
+          ]
+        },
+        {
+          "label": "P2",
+          "kind": "player",
+          "src_px": [
+            586.5,
+            426.8
+          ],
+          "tac_px": [
+            398.7,
+            336.4
+          ],
+          "court_m": [
+            12.2,
+            10.23
+          ]
+        },
+        {
+          "label": "P3",
+          "kind": "player",
+          "src_px": [
+            865.9,
+            372.3
+          ],
+          "tac_px": [
+            640.3,
+            260.4
+          ],
+          "court_m": [
+            20.66,
+            7.51
+          ]
+        },
+        {
+          "label": "P4",
+          "kind": "player",
+          "src_px": [
+            989.5,
+            473.8
+          ],
+          "tac_px": [
+            738.7,
+            357.5
+          ],
+          "court_m": [
+            24.1,
+            10.98
+          ]
+        },
+        {
+          "label": "Ball",
+          "kind": "ball",
+          "src_px": [
+            818.2,
+            362.3
+          ],
+          "tac_px": [
+            597.8,
+            252.4
+          ],
+          "court_m": [
+            19.17,
+            7.23
+          ]
+        }
+      ]
+    }
+  ]
+}

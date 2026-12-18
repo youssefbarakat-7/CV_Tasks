@@ -1,0 +1,46 @@
+{
+  "assets": [
+    {
+      "filename": "left01.jpg",
+      "url": "https://raw.githubusercontent.com/opencv/opencv/master/samples/data/left01.jpg",
+      "license": "Apache-2.0",
+      "board": "9x6",
+      "square_mm": 25.0
+    },
+    {
+      "filename": "left02.jpg",
+      "url": "https://raw.githubusercontent.com/opencv/opencv/master/samples/data/left02.jpg",
+      "license": "Apache-2.0",
+      "board": "9x6",
+      "square_mm": 25.0
+    },
+    {
+      "filename": "left03.jpg",
+      "url": "https://raw.githubusercontent.com/opencv/opencv/master/samples/data/left03.jpg",
+      "license": "Apache-2.0",
+      "board": "9x6",
+      "square_mm": 25.0
+    },
+    {
+      "filename": "left04.jpg",
+      "url": "https://raw.githubusercontent.com/opencv/opencv/master/samples/data/left04.jpg",
+      "license": "Apache-2.0",
+      "board": "9x6",
+      "square_mm": 25.0
+    },
+    {
+      "filename": "left05.jpg",
+      "url": "https://raw.githubusercontent.com/opencv/opencv/master/samples/data/left05.jpg",
+      "license": "Apache-2.0",
+      "board": "9x6",
+      "square_mm": 25.0
+    },
+    {
+      "filename": "left06.jpg",
+      "url": "https://raw.githubusercontent.com/opencv/opencv/master/samples/data/left06.jpg",
+      "license": "Apache-2.0",
+      "board": "9x6",
+      "square_mm": 25.0
+    }
+  ]
+}

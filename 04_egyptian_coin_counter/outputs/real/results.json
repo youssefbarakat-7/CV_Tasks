@@ -1,0 +1,82 @@
+{
+  "image": "real_photos\\egyptian_coins_real_01.jpg",
+  "ref_mode": "coin",
+  "ref_width_mm": 25.0,
+  "pixels_per_mm": 6.88,
+  "use_color_check": true,
+  "coin_count": 6,
+  "counts": {
+    "1 EGP": 5,
+    "50 PT": 1,
+    "25 PT": 0
+  },
+  "total_egp": 5.5,
+  "coins": [
+    {
+      "x": 263,
+      "y": 89,
+      "radius_px": 73,
+      "diameter_mm": 21.22,
+      "label": "1 EGP",
+      "value_egp": 1.0,
+      "color_class": "bimetallic",
+      "s_inner": 104.9,
+      "s_outer": 57.5
+    },
+    {
+      "x": 179,
+      "y": 232,
+      "radius_px": 81,
+      "diameter_mm": 23.55,
+      "label": "1 EGP",
+      "value_egp": 1.0,
+      "color_class": "bimetallic",
+      "s_inner": 159.2,
+      "s_outer": 63.7
+    },
+    {
+      "x": 350,
+      "y": 238,
+      "radius_px": 84,
+      "diameter_mm": 24.42,
+      "label": "1 EGP",
+      "value_egp": 1.0,
+      "color_class": "bimetallic",
+      "s_inner": 113.8,
+      "s_outer": 50.3
+    },
+    {
+      "x": 263,
+      "y": 375,
+      "radius_px": 78,
+      "diameter_mm": 22.67,
+      "label": "50 PT",
+      "value_egp": 0.5,
+      "color_class": "gold",
+      "s_inner": 153.9,
+      "s_outer": 145.3
+    },
+    {
+      "x": 99,
+      "y": 391,
+      "radius_px": 85,
+      "diameter_mm": 24.71,
+      "label": "1 EGP",
+      "value_egp": 1.0,
+      "color_class": "bimetallic",
+      "s_inner": 164.0,
+      "s_outer": 101.0
+    },
+    {
+      "x": 430,
+      "y": 391,
+      "radius_px": 86,
+      "diameter_mm": 25.0,
+      "label": "1 EGP",
+      "value_egp": 1.0,
+      "color_class": "bimetallic",
+      "s_inner": 151.9,
+      "s_outer": 66.1
+    }
+  ]
+}

@@ -1,0 +1,3673 @@
+{
+  "summary": {
+    "sheets_graded": 12,
+    "mean_pct": 77.1,
+    "min_pct": 55.0,
+    "max_pct": 100.0,
+    "manual_review_sheets": 3
+  },
+  "item_analysis": [
+    {
+      "question": 1,
+      "key": "B",
+      "facility_pct": 75.0,
+      "wrong_pct": 25.0,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 2,
+      "key": "D",
+      "facility_pct": 75.0,
+      "wrong_pct": 25.0,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 3,
+      "key": "A",
+      "facility_pct": 75.0,
+      "wrong_pct": 16.7,
+      "blank_pct": 0.0,
+      "flagged_count": 1
+    },
+    {
+      "question": 4,
+      "key": "C",
+      "facility_pct": 75.0,
+      "wrong_pct": 16.7,
+      "blank_pct": 0.0,
+      "flagged_count": 1
+    },
+    {
+      "question": 5,
+      "key": "B",
+      "facility_pct": 91.7,
+      "wrong_pct": 8.3,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 6,
+      "key": "A",
+      "facility_pct": 91.7,
+      "wrong_pct": 8.3,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 7,
+      "key": "D",
+      "facility_pct": 33.3,
+      "wrong_pct": 66.7,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 8,
+      "key": "C",
+      "facility_pct": 66.7,
+      "wrong_pct": 25.0,
+      "blank_pct": 0.0,
+      "flagged_count": 1
+    },
+    {
+      "question": 9,
+      "key": "B",
+      "facility_pct": 66.7,
+      "wrong_pct": 33.3,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 10,
+      "key": "A",
+      "facility_pct": 91.7,
+      "wrong_pct": 8.3,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 11,
+      "key": "C",
+      "facility_pct": 83.3,
+      "wrong_pct": 16.7,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 12,
+      "key": "B",
+      "facility_pct": 83.3,
+      "wrong_pct": 8.3,
+      "blank_pct": 8.3,
+      "flagged_count": 0
+    },
+    {
+      "question": 13,
+      "key": "D",
+      "facility_pct": 66.7,
+      "wrong_pct": 33.3,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 14,
+      "key": "A",
+      "facility_pct": 58.3,
+      "wrong_pct": 41.7,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 15,
+      "key": "C",
+      "facility_pct": 91.7,
+      "wrong_pct": 0.0,
+      "blank_pct": 0.0,
+      "flagged_count": 1
+    },
+    {
+      "question": 16,
+      "key": "D",
+      "facility_pct": 91.7,
+      "wrong_pct": 8.3,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 17,
+      "key": "B",
+      "facility_pct": 75.0,
+      "wrong_pct": 16.7,
+      "blank_pct": 0.0,
+      "flagged_count": 1
+    },
+    {
+      "question": 18,
+      "key": "A",
+      "facility_pct": 83.3,
+      "wrong_pct": 16.7,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    },
+    {
+      "question": 19,
+      "key": "C",
+      "facility_pct": 83.3,
+      "wrong_pct": 8.3,
+      "blank_pct": 8.3,
+      "flagged_count": 0
+    },
+    {
+      "question": 20,
+      "key": "D",
+      "facility_pct": 83.3,
+      "wrong_pct": 16.7,
+      "blank_pct": 0.0,
+      "flagged_count": 0
+    }
+  ],
+  "sheets": [
+    {
+      "sheet": "student_01.png",
+      "rectify_mode": "markers",
+      "score": 20,
+      "total_questions": 20,
+      "percentage": 100.0,
+      "needs_manual_review": false,
+      "flagged_questions": [],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.998,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.948
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.937,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.981,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.952,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.992,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.975,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.997,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.954,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.963
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.986,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.929,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_02.png",
+      "rectify_mode": "markers",
+      "score": 19,
+      "total_questions": 20,
+      "percentage": 95.0,
+      "needs_manual_review": false,
+      "flagged_questions": [],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.999
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.987,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.954,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.985,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.942,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.953
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.931,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.925,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.989,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.992,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.987,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.942
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.932,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.946
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.976,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.966,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.979,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.972
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_03.png",
+      "rectify_mode": "markers",
+      "score": 18,
+      "total_questions": 20,
+      "percentage": 90.0,
+      "needs_manual_review": false,
+      "flagged_questions": [],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.977,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.953
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.958,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.999,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.999
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.988,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.966,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.984,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.983,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.932
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.986,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.974,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.945,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.991
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_04.png",
+      "rectify_mode": "markers",
+      "score": 17,
+      "total_questions": 20,
+      "percentage": 85.0,
+      "needs_manual_review": false,
+      "flagged_questions": [],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.977,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.943,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.95,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.97,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.938,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.954,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.971,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.995,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.964,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.965,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.926,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.964,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.932,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.953,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.966
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_05.png",
+      "rectify_mode": "markers",
+      "score": 16,
+      "total_questions": 20,
+      "percentage": 80.0,
+      "needs_manual_review": false,
+      "flagged_questions": [],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.991
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.944
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.998,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.959,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.974,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.948,
+            0.0
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.925,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.954,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.946,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.989,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.996,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.996,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.997
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.957,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.968,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.931,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_06.png",
+      "rectify_mode": "markers",
+      "score": 15,
+      "total_questions": 20,
+      "percentage": 75.0,
+      "needs_manual_review": false,
+      "flagged_questions": [],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.931,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.979
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.972,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.955,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.967
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.998,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.97,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.979
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.999,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.999,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.958,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.997,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.986,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.999
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.966,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.986,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.963,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.999
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_07.png",
+      "rectify_mode": "markers",
+      "score": 14,
+      "total_questions": 20,
+      "percentage": 70.0,
+      "needs_manual_review": false,
+      "flagged_questions": [],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.94
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.987,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.97,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.956,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.951,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.999,
+            0.0
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.984,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.931,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.913,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.998,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.995,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.951,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.999,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.968,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.969,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_08.png",
+      "rectify_mode": "markers",
+      "score": 13,
+      "total_questions": 20,
+      "percentage": 65.0,
+      "needs_manual_review": false,
+      "flagged_questions": [],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.976
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.913
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.935
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.957,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.996,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.962
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.974,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.954,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": null,
+          "status": "BLANK",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.915,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.999,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.947
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.946,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.973
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.971,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.934,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_09.png",
+      "rectify_mode": "markers",
+      "score": 11,
+      "total_questions": 20,
+      "percentage": 55.0,
+      "needs_manual_review": false,
+      "flagged_questions": [],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.989,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.984,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.943,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.989,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.948,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.977,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.974
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.969,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.999,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.976,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.957,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.93,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.967
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_10.png",
+      "rectify_mode": "markers",
+      "score": 15,
+      "total_questions": 20,
+      "percentage": 75.0,
+      "needs_manual_review": true,
+      "flagged_questions": [
+        4,
+        15
+      ],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.975,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "A/C",
+          "status": "MULTIPLE",
+          "score": 0,
+          "needs_review": true,
+          "fill_ratios": [
+            0.942,
+            0.0,
+            0.98,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.996,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.949,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.979,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.933,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.959,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.957,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.964,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.965
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.975,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "B/C",
+          "status": "MULTIPLE",
+          "score": 0,
+          "needs_review": true,
+          "fill_ratios": [
+            0.0,
+            0.935,
+            0.971,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.986
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.978,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.999,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_11.png",
+      "rectify_mode": "markers",
+      "score": 15,
+      "total_questions": 20,
+      "percentage": 75.0,
+      "needs_manual_review": true,
+      "flagged_questions": [
+        8
+      ],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.971,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.99
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.999,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.977
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.954,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.981,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "C",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.936,
+            0.0
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "C?",
+          "status": "AMBIGUOUS",
+          "score": 0,
+          "needs_review": true,
+          "fill_ratios": [
+            0.23,
+            0.0,
+            0.948,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.929,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "D",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.954
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.972
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.981,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.961,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.907
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.955,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.932,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.929
+          ]
+        }
+      ]
+    },
+    {
+      "sheet": "student_12.png",
+      "rectify_mode": "markers",
+      "score": 12,
+      "total_questions": 20,
+      "percentage": 60.0,
+      "needs_manual_review": true,
+      "flagged_questions": [
+        3,
+        17
+      ],
+      "questions": [
+        {
+          "q": 1,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.999,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 2,
+          "expected": "D",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.999,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 3,
+          "expected": "A",
+          "selected": "A/B",
+          "status": "MULTIPLE",
+          "score": 0,
+          "needs_review": true,
+          "fill_ratios": [
+            1.0,
+            0.956,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 4,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "q": 5,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.979,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 6,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.993,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 7,
+          "expected": "D",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.94,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 8,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.953,
+            0.0
+          ]
+        },
+        {
+          "q": 9,
+          "expected": "B",
+          "selected": "A",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.974,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 10,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.973,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 11,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.997,
+            0.0
+          ]
+        },
+        {
+          "q": 12,
+          "expected": "B",
+          "selected": "B",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.95,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 13,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.929
+          ]
+        },
+        {
+          "q": 14,
+          "expected": "A",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.968,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 15,
+          "expected": "C",
+          "selected": "C",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.976,
+            0.0
+          ]
+        },
+        {
+          "q": 16,
+          "expected": "D",
+          "selected": "D",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "q": 17,
+          "expected": "B",
+          "selected": "A?",
+          "status": "AMBIGUOUS",
+          "score": 0,
+          "needs_review": true,
+          "fill_ratios": [
+            0.212,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 18,
+          "expected": "A",
+          "selected": "A",
+          "status": "CORRECT",
+          "score": 1,
+          "needs_review": false,
+          "fill_ratios": [
+            0.983,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 19,
+          "expected": "C",
+          "selected": null,
+          "status": "BLANK",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "q": 20,
+          "expected": "D",
+          "selected": "B",
+          "status": "WRONG",
+          "score": 0,
+          "needs_review": false,
+          "fill_ratios": [
+            0.0,
+            0.998,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "results": [
+    {
+      "image": "real_01_broadcast_court.png",
+      "court_type": "tennis",
+      "detection_method": "hough-template",
+      "detected_corners": [
+        [
+          720.8,
+          492.9
+        ],
+        [
+          1871.5,
+          493.5
+        ],
+        [
+          2349.1,
+          1229.3
+        ],
+        [
+          260.5,
+          1228.9
+        ]
+      ],
+      "projected_points": [
+        {
+          "label": "Near",
+          "kind": "player",
+          "src_px": [
+            1270.0,
+            1280.0
+          ],
+          "tac_px": [
+            272.4,
+            921.1
+          ],
+          "court_m": [
+            5.3,
+            24.65
+          ]
+        },
+        {
+          "label": "Far",
+          "kind": "player",
+          "src_px": [
+            1210.0,
+            495.0
+          ],
+          "tac_px": [
+            245.6,
+            53.8
+          ],
+          "court_m": [
+            4.66,
+            0.11
+          ]
+        },
+        {
+          "label": "Ball",
+          "kind": "ball",
+          "src_px": [
+            995.0,
+            515.0
+          ],
+          "tac_px": [
+            162.3,
+            94.4
+          ],
+          "court_m": [
+            2.68,
+            1.26
+          ]
+        }
+      ]
+    },
+    {
+      "image": "real_02_broadcast_court.png",
+      "court_type": "tennis",
+      "detection_method": "hough-template",
+      "detected_corners": [
+        [
+          749.1,
+          492.7
+        ],
+        [
+          1902.5,
+          494.5
+        ],
+        [
+          2378.0,
+          1228.0
+        ],
+        [
+          289.6,
+          1228.0
+        ]
+      ],
+      "projected_points": []
+    }
+  ]
+}

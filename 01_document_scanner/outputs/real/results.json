@@ -1,0 +1,754 @@
+{
+  "results": [
+    {
+      "image": "real_photos\\real_01_desk.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 1694,
+      "output_height": 2260,
+      "corners": [
+        [
+          81.6,
+          643.01
+        ],
+        [
+          1543.87,
+          394.94
+        ],
+        [
+          2359.87,
+          2102.02
+        ],
+        [
+          806.21,
+          2787.46
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_02_receipt.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 1177,
+      "output_height": 1724,
+      "corners": [
+        [
+          538.56,
+          982.46
+        ],
+        [
+          1576.51,
+          930.24
+        ],
+        [
+          1837.63,
+          2536.13
+        ],
+        [
+          669.12,
+          2705.86
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_03_math_sheet.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 1899,
+      "output_height": 2443,
+      "corners": [
+        [
+          46.66,
+          103.68
+        ],
+        [
+          1923.26,
+          119.23
+        ],
+        [
+          1915.49,
+          2563.49
+        ],
+        [
+          12.96,
+          2550.53
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_04_notepad.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 2023,
+      "output_height": 2839,
+      "corners": [
+        [
+          345.98,
+          339.46
+        ],
+        [
+          1974.72,
+          310.08
+        ],
+        [
+          2167.3,
+          3146.5
+        ],
+        [
+          140.35,
+          3146.5
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_05_tax_form.jpg",
+      "detection_method": "minAreaRect-fallback",
+      "scan_mode": "bw",
+      "output_width": 1270,
+      "output_height": 1644,
+      "corners": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1273.8,
+          0.0
+        ],
+        [
+          1273.8,
+          1648.35
+        ],
+        [
+          0.0,
+          1648.35
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_06_chart.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 2836,
+      "output_height": 2121,
+      "corners": [
+        [
+          329.66,
+          231.74
+        ],
+        [
+          2914.75,
+          264.38
+        ],
+        [
+          3042.05,
+          2327.23
+        ],
+        [
+          202.37,
+          2353.34
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_07_bill.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 2272,
+      "output_height": 921,
+      "corners": [
+        [
+          659.33,
+          871.49
+        ],
+        [
+          2738.5,
+          773.57
+        ],
+        [
+          2856.0,
+          1690.75
+        ],
+        [
+          580.99,
+          1742.98
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_08_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 855,
+      "output_height": 984,
+      "corners": [
+        [
+          11.52,
+          188.16
+        ],
+        [
+          870.4,
+          168.96
+        ],
+        [
+          875.52,
+          1140.48
+        ],
+        [
+          107.52,
+          1171.2
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_09_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 859,
+      "output_height": 1029,
+      "corners": [
+        [
+          127.01,
+          269.57
+        ],
+        [
+          754.27,
+          304.56
+        ],
+        [
+          863.0,
+          1294.7
+        ],
+        [
+          0.0,
+          1294.7
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_10_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 608,
+      "output_height": 1100,
+      "corners": [
+        [
+          88.13,
+          90.72
+        ],
+        [
+          675.22,
+          62.21
+        ],
+        [
+          749.09,
+          1149.55
+        ],
+        [
+          138.67,
+          1193.62
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_11_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 790,
+      "output_height": 1280,
+      "corners": [
+        [
+          68.69,
+          12.96
+        ],
+        [
+          863.0,
+          0.0
+        ],
+        [
+          754.27,
+          1185.84
+        ],
+        [
+          0.0,
+          1294.7
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_12_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 2407,
+      "output_height": 2679,
+      "corners": [
+        [
+          0.0,
+          536.58
+        ],
+        [
+          2297.86,
+          1265.66
+        ],
+        [
+          1773.57,
+          3813.38
+        ],
+        [
+          208.9,
+          3211.26
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_13_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 776,
+      "output_height": 1114,
+      "corners": [
+        [
+          88.13,
+          0.0
+        ],
+        [
+          863.0,
+          92.02
+        ],
+        [
+          778.9,
+          1206.58
+        ],
+        [
+          46.66,
+          1061.42
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_14_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 859,
+      "output_height": 1291,
+      "corners": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          618.19,
+          73.87
+        ],
+        [
+          863.0,
+          1294.7
+        ],
+        [
+          0.0,
+          1294.7
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_15_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 622,
+      "output_height": 778,
+      "corners": [
+        [
+          22.03,
+          513.22
+        ],
+        [
+          509.33,
+          905.9
+        ],
+        [
+          473.04,
+          1294.7
+        ],
+        [
+          0.0,
+          1294.7
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_16_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 1827,
+      "output_height": 2953,
+      "corners": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1831.1,
+          0.0
+        ],
+        [
+          1831.1,
+          2957.18
+        ],
+        [
+          401.47,
+          2516.54
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_17_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 695,
+      "output_height": 902,
+      "corners": [
+        [
+          121.82,
+          198.29
+        ],
+        [
+          738.72,
+          212.54
+        ],
+        [
+          771.12,
+          1117.15
+        ],
+        [
+          72.58,
+          1102.9
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_18_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 372,
+      "output_height": 866,
+      "corners": [
+        [
+          275.2,
+          225.28
+        ],
+        [
+          637.44,
+          220.16
+        ],
+        [
+          650.24,
+          1090.56
+        ],
+        [
+          273.92,
+          1088.0
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_19_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 761,
+      "output_height": 1281,
+      "corners": [
+        [
+          85.54,
+          110.16
+        ],
+        [
+          820.37,
+          0.0
+        ],
+        [
+          863.0,
+          1284.34
+        ],
+        [
+          98.5,
+          1294.7
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_20_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 768,
+      "output_height": 1038,
+      "corners": [
+        [
+          174.08,
+          184.32
+        ],
+        [
+          725.76,
+          177.92
+        ],
+        [
+          762.88,
+          1091.84
+        ],
+        [
+          0.0,
+          1212.16
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_21_cord.jpg",
+      "detection_method": "minAreaRect-fallback",
+      "scan_mode": "bw",
+      "output_width": 784,
+      "output_height": 1131,
+      "corners": [
+        [
+          75.17,
+          0.0
+        ],
+        [
+          863.0,
+          0.0
+        ],
+        [
+          863.0,
+          1135.3
+        ],
+        [
+          75.17,
+          1135.3
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_22_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 669,
+      "output_height": 1042,
+      "corners": [
+        [
+          93.31,
+          171.07
+        ],
+        [
+          733.54,
+          152.93
+        ],
+        [
+          762.05,
+          1198.8
+        ],
+        [
+          89.42,
+          1189.73
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_23_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 859,
+      "output_height": 889,
+      "corners": [
+        [
+          47.95,
+          403.06
+        ],
+        [
+          666.14,
+          625.97
+        ],
+        [
+          863.0,
+          1294.7
+        ],
+        [
+          0.0,
+          1294.7
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_24_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 650,
+      "output_height": 682,
+      "corners": [
+        [
+          111.36,
+          600.32
+        ],
+        [
+          618.24,
+          600.32
+        ],
+        [
+          718.08,
+          1278.72
+        ],
+        [
+          64.0,
+          1278.72
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_25_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 667,
+      "output_height": 892,
+      "corners": [
+        [
+          41.47,
+          399.17
+        ],
+        [
+          558.58,
+          826.85
+        ],
+        [
+          570.24,
+          1294.7
+        ],
+        [
+          0.0,
+          1294.7
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_26_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 1061,
+      "output_height": 1180,
+      "corners": [
+        [
+          67.39,
+          148.61
+        ],
+        [
+          1031.62,
+          131.33
+        ],
+        [
+          1062.72,
+          1315.01
+        ],
+        [
+          0.0,
+          1245.89
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_27_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 824,
+      "output_height": 960,
+      "corners": [
+        [
+          22.03,
+          0.0
+        ],
+        [
+          806.11,
+          0.0
+        ],
+        [
+          816.48,
+          964.22
+        ],
+        [
+          0.0,
+          826.85
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_28_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 660,
+      "output_height": 1239,
+      "corners": [
+        [
+          171.07,
+          54.43
+        ],
+        [
+          727.06,
+          112.75
+        ],
+        [
+          752.98,
+          1294.7
+        ],
+        [
+          89.42,
+          1294.7
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_29_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 1816,
+      "output_height": 2294,
+      "corners": [
+        [
+          286.72,
+          380.93
+        ],
+        [
+          2072.58,
+          503.81
+        ],
+        [
+          2134.02,
+          2609.15
+        ],
+        [
+          315.39,
+          2678.78
+        ]
+      ]
+    },
+    {
+      "image": "real_photos\\real_30_cord.jpg",
+      "detection_method": "contour",
+      "scan_mode": "bw",
+      "output_width": 1412,
+      "output_height": 3046,
+      "corners": [
+        [
+          274.18,
+          394.94
+        ],
+        [
+          1687.49,
+          483.07
+        ],
+        [
+          1831.1,
+          3260.74
+        ],
+        [
+          1318.66,
+          3260.74
+        ]
+      ]
+    }
+  ]
+}

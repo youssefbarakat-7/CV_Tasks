@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "input": "real_photos\\real_01_color_checker.pgm",
+      "width": 6080,
+      "height": 4044,
+      "bayer_pattern": "RGGB",
+      "bit_depth": 14,
+      "black_level": 0.0,
+      "is_simulated_bayer": false,
+      "demosaic_method": "opencv_ea",
+      "wb_mode": "gray_world",
+      "wb_gains": [
+        2.2924,
+        1.0,
+        1.3454
+      ],
+      "exposure_ev": 0.0,
+      "gamma": 2.2
+    },
+    {
+      "input": "real_photos\\real_02_egyptian_coins.jpg",
+      "width": 530,
+      "height": 532,
+      "bayer_pattern": "RGGB",
+      "bit_depth": 12,
+      "black_level": 64.0,
+      "is_simulated_bayer": true,
+      "demosaic_method": "opencv_ea",
+      "wb_mode": "gray_world",
+      "wb_gains": [
+        1.5314,
+        1.0,
+        1.7001
+      ],
+      "exposure_ev": 0.0,
+      "gamma": 2.2,
+      "psnr_db": 15.83,
+      "rmse": 41.23
+    },
+    {
+      "input": "real_photos\\real_03_desk_bill.jpg",
+      "width": 3264,
+      "height": 2448,
+      "bayer_pattern": "RGGB",
+      "bit_depth": 12,
+      "black_level": 64.0,
+      "is_simulated_bayer": true,
+      "demosaic_method": "opencv_ea",
+      "wb_mode": "gray_world",
+      "wb_gains": [
+        1.3248,
+        1.0,
+        1.6268
+      ],
+      "exposure_ev": 0.0,
+      "gamma": 2.2,
+      "psnr_db": 24.36,
+      "rmse": 15.43
+    }
+  ]
+}

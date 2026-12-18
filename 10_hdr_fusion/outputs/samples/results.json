@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "bracket": "sample_01_desert_arch",
+      "width": 960,
+      "height": 640,
+      "frame_count": 5,
+      "exposures_s": [
+        0.03125,
+        0.125,
+        0.5,
+        2.0,
+        8.0
+      ],
+      "tonemap": "reinhard",
+      "dynamic_range_ev": 9.35,
+      "clipped_before_pct": 25.97,
+      "clipped_after_pct": 2.26,
+      "ghost_pixel_pct": 0.37
+    },
+    {
+      "bracket": "sample_02_desert_motion",
+      "width": 960,
+      "height": 640,
+      "frame_count": 5,
+      "exposures_s": [
+        0.03125,
+        0.125,
+        0.5,
+        2.0,
+        8.0
+      ],
+      "tonemap": "reinhard",
+      "dynamic_range_ev": 9.35,
+      "clipped_before_pct": 25.16,
+      "clipped_after_pct": 2.25,
+      "ghost_pixel_pct": 3.74
+    }
+  ]
+}

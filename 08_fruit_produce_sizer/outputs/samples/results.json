@@ -1,0 +1,523 @@
+{
+  "config": {
+    "ref_mode": "auto",
+    "seg_method": "grabcut",
+    "produce_type": "auto",
+    "used_calibration": true
+  },
+  "images": [
+    {
+      "filename": "sample_01_tomatoes_overhead.png",
+      "width": 1100,
+      "height": 742,
+      "produce_type": "tomato",
+      "item_count": 4,
+      "reference": {
+        "method": "checkerboard",
+        "px_per_mm": 4.7916,
+        "rectified": true,
+        "mask_bbox": [
+          99,
+          83,
+          235,
+          188
+        ],
+        "confidence": 0.98,
+        "notes": "4x3 card (10.0mm/sq), rectified plane"
+      },
+      "counts_by_ripeness": {
+        "Red (Ripe)": 3,
+        "Green (Unripe)": 1
+      },
+      "counts_by_grade": {
+        "Grade A (Export)": 2,
+        "Grade B (Market)": 1,
+        "Hold (Unripe)": 1
+      },
+      "items": [
+        {
+          "item_id": 1,
+          "produce_type": "tomato",
+          "bbox": [
+            613,
+            114,
+            277,
+            267
+          ],
+          "center_px": [
+            751.0,
+            247.0
+          ],
+          "length_mm": 57.6,
+          "width_mm": 55.51,
+          "equiv_diameter_mm": 56.49,
+          "area_cm2": 25.06,
+          "est_volume_cm3": 92.94,
+          "aspect_ratio": 1.038,
+          "circularity": 0.894,
+          "mean_lab": [
+            96.4,
+            180.8,
+            169.0
+          ],
+          "mean_hsv": [
+            2.9,
+            218.8,
+            171.5
+          ],
+          "blemish_pct": 3.29,
+          "ripeness": "Red (Ripe)",
+          "size_class": "Medium",
+          "quality_grade": "Grade A (Export)"
+        },
+        {
+          "item_id": 2,
+          "produce_type": "tomato",
+          "bbox": [
+            378,
+            166,
+            154,
+            145
+          ],
+          "center_px": [
+            454.8,
+            237.8
+          ],
+          "length_mm": 31.43,
+          "width_mm": 30.4,
+          "equiv_diameter_mm": 31.07,
+          "area_cm2": 7.58,
+          "est_volume_cm3": 15.21,
+          "aspect_ratio": 1.034,
+          "circularity": 0.905,
+          "mean_lab": [
+            94.8,
+            177.5,
+            166.3
+          ],
+          "mean_hsv": [
+            3.3,
+            212.1,
+            165.8
+          ],
+          "blemish_pct": 3.87,
+          "ripeness": "Red (Ripe)",
+          "size_class": "Cherry",
+          "quality_grade": "Grade A (Export)"
+        },
+        {
+          "item_id": 3,
+          "produce_type": "tomato",
+          "bbox": [
+            230,
+            358,
+            354,
+            334
+          ],
+          "center_px": [
+            406.8,
+            524.8
+          ],
+          "length_mm": 72.16,
+          "width_mm": 70.83,
+          "equiv_diameter_mm": 71.45,
+          "area_cm2": 40.09,
+          "est_volume_cm3": 189.58,
+          "aspect_ratio": 1.019,
+          "circularity": 0.896,
+          "mean_lab": [
+            131.5,
+            159.3,
+            144.8
+          ],
+          "mean_hsv": [
+            2.0,
+            120.2,
+            181.1
+          ],
+          "blemish_pct": 9.2,
+          "ripeness": "Red (Ripe)",
+          "size_class": "Large",
+          "quality_grade": "Grade B (Market)"
+        },
+        {
+          "item_id": 4,
+          "produce_type": "tomato",
+          "bbox": [
+            656,
+            405,
+            249,
+            240
+          ],
+          "center_px": [
+            780.0,
+            524.5
+          ],
+          "length_mm": 51.76,
+          "width_mm": 49.88,
+          "equiv_diameter_mm": 50.87,
+          "area_cm2": 20.32,
+          "est_volume_cm3": 67.42,
+          "aspect_ratio": 1.038,
+          "circularity": 0.9,
+          "mean_lab": [
+            124.8,
+            86.9,
+            167.5
+          ],
+          "mean_hsv": [
+            55.8,
+            171.9,
+            132.5
+          ],
+          "blemish_pct": 7.32,
+          "ripeness": "Green (Unripe)",
+          "size_class": "Small",
+          "quality_grade": "Hold (Unripe)"
+        }
+      ]
+    },
+    {
+      "filename": "sample_02_dates_angled.png",
+      "width": 1225,
+      "height": 845,
+      "produce_type": "date",
+      "item_count": 5,
+      "reference": {
+        "method": "checkerboard",
+        "px_per_mm": 4.0614,
+        "rectified": true,
+        "mask_bbox": [
+          224,
+          260,
+          200,
+          159
+        ],
+        "confidence": 0.98,
+        "notes": "4x3 card (10.0mm/sq), rectified plane"
+      },
+      "counts_by_ripeness": {
+        "Khalal (Yellow)": 2,
+        "Rutab (Amber)": 2,
+        "Tamr (Dark)": 1
+      },
+      "counts_by_grade": {
+        "Grade C (Processing)": 1,
+        "Grade A (Export)": 2,
+        "Grade B (Market)": 2
+      },
+      "items": [
+        {
+          "item_id": 1,
+          "produce_type": "date",
+          "bbox": [
+            464,
+            302,
+            142,
+            90
+          ],
+          "center_px": [
+            534.0,
+            346.5
+          ],
+          "length_mm": 36.22,
+          "width_mm": 20.05,
+          "equiv_diameter_mm": 26.74,
+          "area_cm2": 5.62,
+          "est_volume_cm3": 7.62,
+          "aspect_ratio": 1.807,
+          "circularity": 0.79,
+          "mean_lab": [
+            159.1,
+            131.1,
+            186.8
+          ],
+          "mean_hsv": [
+            22.4,
+            205.7,
+            183.7
+          ],
+          "blemish_pct": 17.78,
+          "ripeness": "Khalal (Yellow)",
+          "size_class": "Medium",
+          "quality_grade": "Grade C (Processing)"
+        },
+        {
+          "item_id": 2,
+          "produce_type": "date",
+          "bbox": [
+            703,
+            299,
+            171,
+            111
+          ],
+          "center_px": [
+            787.5,
+            354.4
+          ],
+          "length_mm": 44.49,
+          "width_mm": 23.43,
+          "equiv_diameter_mm": 32.02,
+          "area_cm2": 8.05,
+          "est_volume_cm3": 12.79,
+          "aspect_ratio": 1.899,
+          "circularity": 0.772,
+          "mean_lab": [
+            98.2,
+            149.9,
+            166.1
+          ],
+          "mean_hsv": [
+            13.0,
+            204.8,
+            136.5
+          ],
+          "blemish_pct": 1.0,
+          "ripeness": "Rutab (Amber)",
+          "size_class": "Large",
+          "quality_grade": "Grade A (Export)"
+        },
+        {
+          "item_id": 3,
+          "produce_type": "date",
+          "bbox": [
+            348,
+            522,
+            203,
+            104
+          ],
+          "center_px": [
+            448.8,
+            568.9
+          ],
+          "length_mm": 49.29,
+          "width_mm": 25.27,
+          "equiv_diameter_mm": 34.2,
+          "area_cm2": 9.19,
+          "est_volume_cm3": 16.48,
+          "aspect_ratio": 1.95,
+          "circularity": 0.738,
+          "mean_lab": [
+            52.8,
+            140.2,
+            141.9
+          ],
+          "mean_hsv": [
+            8.8,
+            150.3,
+            72.4
+          ],
+          "blemish_pct": 0.0,
+          "ripeness": "Tamr (Dark)",
+          "size_class": "Large",
+          "quality_grade": "Grade A (Export)"
+        },
+        {
+          "item_id": 4,
+          "produce_type": "date",
+          "bbox": [
+            596,
+            509,
+            169,
+            138
+          ],
+          "center_px": [
+            679.9,
+            578.0
+          ],
+          "length_mm": 47.91,
+          "width_mm": 24.97,
+          "equiv_diameter_mm": 34.37,
+          "area_cm2": 9.28,
+          "est_volume_cm3": 15.64,
+          "aspect_ratio": 1.919,
+          "circularity": 0.773,
+          "mean_lab": [
+            91.3,
+            148.7,
+            164.4
+          ],
+          "mean_hsv": [
+            13.1,
+            208.4,
+            127.6
+          ],
+          "blemish_pct": 14.89,
+          "ripeness": "Rutab (Amber)",
+          "size_class": "Large",
+          "quality_grade": "Grade B (Market)"
+        },
+        {
+          "item_id": 5,
+          "produce_type": "date",
+          "bbox": [
+            799,
+            504,
+            132,
+            118
+          ],
+          "center_px": [
+            864.1,
+            562.1
+          ],
+          "length_mm": 38.13,
+          "width_mm": 20.75,
+          "equiv_diameter_mm": 28.05,
+          "area_cm2": 6.18,
+          "est_volume_cm3": 8.6,
+          "aspect_ratio": 1.837,
+          "circularity": 0.787,
+          "mean_lab": [
+            156.3,
+            130.6,
+            185.6
+          ],
+          "mean_hsv": [
+            22.7,
+            204.3,
+            179.2
+          ],
+          "blemish_pct": 11.27,
+          "ripeness": "Khalal (Yellow)",
+          "size_class": "Medium",
+          "quality_grade": "Grade B (Market)"
+        }
+      ]
+    },
+    {
+      "filename": "sample_03_tomatoes_ruler.png",
+      "width": 1100,
+      "height": 760,
+      "produce_type": "tomato",
+      "item_count": 3,
+      "reference": {
+        "method": "ruler",
+        "px_per_mm": 5.138,
+        "rectified": false,
+        "mask_bbox": [
+          0,
+          614,
+          1100,
+          146
+        ],
+        "confidence": 0.99,
+        "notes": "Metric ruler (bottom strip, 1mm tick period=5.14px)"
+      },
+      "counts_by_ripeness": {
+        "Red (Ripe)": 2,
+        "Breaker (Turning)": 1
+      },
+      "counts_by_grade": {
+        "Grade B (Market)": 2,
+        "Grade A (Export)": 1
+      },
+      "items": [
+        {
+          "item_id": 1,
+          "produce_type": "tomato",
+          "bbox": [
+            658,
+            133,
+            384,
+            378
+          ],
+          "center_px": [
+            852.5,
+            322.0
+          ],
+          "length_mm": 75.28,
+          "width_mm": 71.7,
+          "equiv_diameter_mm": 73.4,
+          "area_cm2": 42.32,
+          "est_volume_cm3": 202.65,
+          "aspect_ratio": 1.05,
+          "circularity": 0.782,
+          "mean_lab": [
+            94.2,
+            181.1,
+            168.9
+          ],
+          "mean_hsv": [
+            1.8,
+            221.1,
+            169.3
+          ],
+          "blemish_pct": 5.51,
+          "ripeness": "Red (Ripe)",
+          "size_class": "Large",
+          "quality_grade": "Grade B (Market)"
+        },
+        {
+          "item_id": 2,
+          "produce_type": "tomato",
+          "bbox": [
+            109,
+            235,
+            204,
+            203
+          ],
+          "center_px": [
+            210.5,
+            336.0
+          ],
+          "length_mm": 39.51,
+          "width_mm": 39.32,
+          "equiv_diameter_mm": 39.35,
+          "area_cm2": 12.16,
+          "est_volume_cm3": 31.98,
+          "aspect_ratio": 1.005,
+          "circularity": 0.896,
+          "mean_lab": [
+            115.7,
+            140.8,
+            169.3
+          ],
+          "mean_hsv": [
+            17.9,
+            192.7,
+            145.5
+          ],
+          "blemish_pct": 5.75,
+          "ripeness": "Breaker (Turning)",
+          "size_class": "Small",
+          "quality_grade": "Grade B (Market)"
+        },
+        {
+          "item_id": 3,
+          "produce_type": "tomato",
+          "bbox": [
+            352,
+            182,
+            306,
+            291
+          ],
+          "center_px": [
+            503.0,
+            326.8
+          ],
+          "length_mm": 58.09,
+          "width_mm": 57.47,
+          "equiv_diameter_mm": 57.56,
+          "area_cm2": 26.02,
+          "est_volume_cm3": 100.46,
+          "aspect_ratio": 1.011,
+          "circularity": 0.783,
+          "mean_lab": [
+            96.4,
+            181.5,
+            169.1
+          ],
+          "mean_hsv": [
+            2.0,
+            219.2,
+            172.5
+          ],
+          "blemish_pct": 4.43,
+          "ripeness": "Red (Ripe)",
+          "size_class": "Medium",
+          "quality_grade": "Grade A (Export)"
+        }
+      ]
+    }
+  ]
+}

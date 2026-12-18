@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "input": "samples\\sample_01_macbeth_chart.png",
+      "width": 1200,
+      "height": 840,
+      "bayer_pattern": "RGGB",
+      "bit_depth": 12,
+      "black_level": 64.0,
+      "is_simulated_bayer": false,
+      "demosaic_method": "opencv_ea",
+      "wb_mode": "gray_world",
+      "wb_gains": [
+        1.3295,
+        1.0,
+        1.4253
+      ],
+      "exposure_ev": 0.0,
+      "gamma": 2.2,
+      "psnr_db": 28.55,
+      "rmse": 9.53
+    },
+    {
+      "input": "samples\\sample_02_desert_pyramids.png",
+      "width": 1200,
+      "height": 800,
+      "bayer_pattern": "RGGB",
+      "bit_depth": 12,
+      "black_level": 64.0,
+      "is_simulated_bayer": false,
+      "demosaic_method": "opencv_ea",
+      "wb_mode": "gray_world",
+      "wb_gains": [
+        1.5432,
+        1.0,
+        1.4536
+      ],
+      "exposure_ev": 0.0,
+      "gamma": 2.2,
+      "psnr_db": 32.63,
+      "rmse": 5.95
+    },
+    {
+      "input": "samples\\sample_03_color_stripes.png",
+      "width": 1200,
+      "height": 800,
+      "bayer_pattern": "RGGB",
+      "bit_depth": 12,
+      "black_level": 64.0,
+      "is_simulated_bayer": false,
+      "demosaic_method": "opencv_ea",
+      "wb_mode": "gray_world",
+      "wb_gains": [
+        1.5981,
+        1.0,
+        1.2937
+      ],
+      "exposure_ev": 0.0,
+      "gamma": 2.2,
+      "psnr_db": 26.96,
+      "rmse": 11.45
+    }
+  ]
+}

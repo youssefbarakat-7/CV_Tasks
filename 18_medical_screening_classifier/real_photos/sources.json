@@ -1,0 +1,15 @@
+{
+  "dataset": "opencampus/chest-xray-pneumonia-3class-balanced",
+  "source_url": "https://huggingface.co/datasets/opencampus/chest-xray-pneumonia-3class-balanced",
+  "origin": "Kermany et al. Chest X-Ray Pneumonia (CC-BY-4.0)",
+  "train_counts": {
+    "BACTERIAL_PNEUMONIA": 300,
+    "NORMAL": 300,
+    "VIRAL_PNEUMONIA": 300
+  },
+  "test_counts": {
+    "BACTERIAL_PNEUMONIA": 100,
+    "NORMAL": 100,
+    "VIRAL_PNEUMONIA": 100
+  }
+}

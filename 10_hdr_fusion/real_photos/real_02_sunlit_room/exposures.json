@@ -1,0 +1,18 @@
+[
+  {
+    "file": "img_0.033.jpg",
+    "exposure_s": 0.033
+  },
+  {
+    "file": "img_0.25.jpg",
+    "exposure_s": 0.25
+  },
+  {
+    "file": "img_2.5.jpg",
+    "exposure_s": 2.5
+  },
+  {
+    "file": "img_15.jpg",
+    "exposure_s": 15.0
+  }
+]

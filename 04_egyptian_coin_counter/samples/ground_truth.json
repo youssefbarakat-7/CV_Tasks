@@ -1,0 +1,195 @@
+{
+  "sample_01_mixed_standard.png": {
+    "pixels_per_mm": 10.0,
+    "ref_width_mm": 50.0,
+    "coin_count": 7,
+    "counts": {
+      "1 EGP": 3,
+      "50 PT": 2,
+      "25 PT": 2
+    },
+    "total_egp": 4.5,
+    "coins": [
+      {
+        "x": 789,
+        "y": 199,
+        "radius_px": 125,
+        "diameter_mm": 25.0,
+        "label": "1 EGP"
+      },
+      {
+        "x": 879,
+        "y": 591,
+        "radius_px": 125,
+        "diameter_mm": 25.0,
+        "label": "1 EGP"
+      },
+      {
+        "x": 1047,
+        "y": 307,
+        "radius_px": 125,
+        "diameter_mm": 25.0,
+        "label": "1 EGP"
+      },
+      {
+        "x": 465,
+        "y": 176,
+        "radius_px": 115,
+        "diameter_mm": 23.0,
+        "label": "50 PT"
+      },
+      {
+        "x": 186,
+        "y": 193,
+        "radius_px": 115,
+        "diameter_mm": 23.0,
+        "label": "50 PT"
+      },
+      {
+        "x": 677,
+        "y": 760,
+        "radius_px": 105,
+        "diameter_mm": 21.0,
+        "label": "25 PT"
+      },
+      {
+        "x": 672,
+        "y": 434,
+        "radius_px": 105,
+        "diameter_mm": 21.0,
+        "label": "25 PT"
+      }
+    ]
+  },
+  "sample_02_card_scale.png": {
+    "pixels_per_mm": 7.5,
+    "ref_width_mm": 85.6,
+    "coin_count": 9,
+    "counts": {
+      "1 EGP": 2,
+      "50 PT": 4,
+      "25 PT": 3
+    },
+    "total_egp": 4.75,
+    "coins": [
+      {
+        "x": 334,
+        "y": 190,
+        "radius_px": 94,
+        "diameter_mm": 25.0,
+        "label": "1 EGP"
+      },
+      {
+        "x": 904,
+        "y": 337,
+        "radius_px": 94,
+        "diameter_mm": 25.0,
+        "label": "1 EGP"
+      },
+      {
+        "x": 842,
+        "y": 690,
+        "radius_px": 86,
+        "diameter_mm": 23.0,
+        "label": "50 PT"
+      },
+      {
+        "x": 517,
+        "y": 285,
+        "radius_px": 86,
+        "diameter_mm": 23.0,
+        "label": "50 PT"
+      },
+      {
+        "x": 1111,
+        "y": 343,
+        "radius_px": 86,
+        "diameter_mm": 23.0,
+        "label": "50 PT"
+      },
+      {
+        "x": 1108,
+        "y": 729,
+        "radius_px": 86,
+        "diameter_mm": 23.0,
+        "label": "50 PT"
+      },
+      {
+        "x": 118,
+        "y": 197,
+        "radius_px": 79,
+        "diameter_mm": 21.0,
+        "label": "25 PT"
+      },
+      {
+        "x": 619,
+        "y": 123,
+        "radius_px": 79,
+        "diameter_mm": 21.0,
+        "label": "25 PT"
+      },
+      {
+        "x": 157,
+        "y": 387,
+        "radius_px": 79,
+        "diameter_mm": 21.0,
+        "label": "25 PT"
+      }
+    ]
+  },
+  "sample_03_color_tiebreak.png": {
+    "pixels_per_mm": 10.0,
+    "ref_width_mm": 50.0,
+    "coin_count": 6,
+    "counts": {
+      "1 EGP": 2,
+      "50 PT": 2,
+      "25 PT": 2
+    },
+    "total_egp": 3.5,
+    "coins": [
+      {
+        "x": 907,
+        "y": 443,
+        "radius_px": 125,
+        "diameter_mm": 25.0,
+        "label": "1 EGP"
+      },
+      {
+        "x": 1009,
+        "y": 751,
+        "radius_px": 119,
+        "diameter_mm": 23.8,
+        "label": "1 EGP"
+      },
+      {
+        "x": 692,
+        "y": 256,
+        "radius_px": 115,
+        "diameter_mm": 23.0,
+        "label": "50 PT"
+      },
+      {
+        "x": 439,
+        "y": 163,
+        "radius_px": 115,
+        "diameter_mm": 23.0,
+        "label": "50 PT"
+      },
+      {
+        "x": 164,
+        "y": 218,
+        "radius_px": 111,
+        "diameter_mm": 22.2,
+        "label": "25 PT"
+      },
+      {
+        "x": 1060,
+        "y": 141,
+        "radius_px": 105,
+        "diameter_mm": 21.0,
+        "label": "25 PT"
+      }
+    ]
+  }
+}

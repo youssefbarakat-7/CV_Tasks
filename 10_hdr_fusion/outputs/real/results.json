@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "bracket": "real_01_memorial",
+      "width": 484,
+      "height": 714,
+      "frame_count": 5,
+      "exposures_s": [
+        0.03125,
+        0.125,
+        0.5,
+        2.0,
+        8.0
+      ],
+      "tonemap": "reinhard",
+      "dynamic_range_ev": 7.92,
+      "clipped_before_pct": 1.21,
+      "clipped_after_pct": 0.59,
+      "ghost_pixel_pct": 28.43
+    },
+    {
+      "bracket": "real_02_sunlit_room",
+      "width": 2816,
+      "height": 2112,
+      "frame_count": 4,
+      "exposures_s": [
+        0.033,
+        0.25,
+        2.5,
+        15.0
+      ],
+      "tonemap": "reinhard",
+      "dynamic_range_ev": 11.86,
+      "clipped_before_pct": 6.13,
+      "clipped_after_pct": 0.18,
+      "ghost_pixel_pct": 24.96
+    }
+  ]
+}

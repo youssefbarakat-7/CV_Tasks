@@ -1,0 +1,2364 @@
+{
+  "clips": [
+    {
+      "filename": "sample_01_ringroad_day.mp4",
+      "lighting": "day",
+      "width": 960,
+      "height": 540,
+      "fps": 25.0,
+      "num_frames": 90,
+      "frames": [
+        {
+          "frame_idx": 0,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            442,
+            338,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 1,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            442,
+            338,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 2,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            339,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 3,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            340,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 4,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            340,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 5,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            341,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 6,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            341,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 7,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            342,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 8,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            343,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 9,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            344,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 10,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            344,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 11,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            345,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 12,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            346,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 13,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            346,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 14,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            347,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 15,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            347,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 16,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            348,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 17,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            348,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 18,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 19,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 20,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 21,
+          "lighting": "day",
+          "lane_center_px": 467.81,
+          "offset_m": 0.094,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            439,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 22,
+          "lighting": "day",
+          "lane_center_px": 455.82,
+          "offset_m": 0.186,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            433,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 23,
+          "lighting": "day",
+          "lane_center_px": 444.26,
+          "offset_m": 0.276,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            428,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 24,
+          "lighting": "day",
+          "lane_center_px": 433.3,
+          "offset_m": 0.36,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            423,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 25,
+          "lighting": "day",
+          "lane_center_px": 423.14,
+          "offset_m": 0.438,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            418,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 26,
+          "lighting": "day",
+          "lane_center_px": 413.95,
+          "offset_m": 0.509,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            414,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 27,
+          "lighting": "day",
+          "lane_center_px": 405.9,
+          "offset_m": 0.571,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            410,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 28,
+          "lighting": "day",
+          "lane_center_px": 399.11,
+          "offset_m": 0.624,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            406,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 29,
+          "lighting": "day",
+          "lane_center_px": 393.7,
+          "offset_m": 0.665,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            404,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 30,
+          "lighting": "day",
+          "lane_center_px": 389.78,
+          "offset_m": 0.695,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            401,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 31,
+          "lighting": "day",
+          "lane_center_px": 387.39,
+          "offset_m": 0.714,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            400,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 32,
+          "lighting": "day",
+          "lane_center_px": 386.59,
+          "offset_m": 0.72,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            399,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 33,
+          "lighting": "day",
+          "lane_center_px": 387.39,
+          "offset_m": 0.714,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            400,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 34,
+          "lighting": "day",
+          "lane_center_px": 389.78,
+          "offset_m": 0.695,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            400,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 35,
+          "lighting": "day",
+          "lane_center_px": 393.7,
+          "offset_m": 0.665,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            402,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 36,
+          "lighting": "day",
+          "lane_center_px": 399.11,
+          "offset_m": 0.624,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            404,
+            348,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 37,
+          "lighting": "day",
+          "lane_center_px": 405.9,
+          "offset_m": 0.571,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            407,
+            348,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 38,
+          "lighting": "day",
+          "lane_center_px": 413.95,
+          "offset_m": 0.509,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            410,
+            347,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 39,
+          "lighting": "day",
+          "lane_center_px": 423.14,
+          "offset_m": 0.438,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            414,
+            347,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 40,
+          "lighting": "day",
+          "lane_center_px": 433.3,
+          "offset_m": 0.36,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            418,
+            346,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 41,
+          "lighting": "day",
+          "lane_center_px": 444.26,
+          "offset_m": 0.276,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            423,
+            345,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 42,
+          "lighting": "day",
+          "lane_center_px": 455.82,
+          "offset_m": 0.186,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            427,
+            345,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 43,
+          "lighting": "day",
+          "lane_center_px": 467.81,
+          "offset_m": 0.094,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            432,
+            344,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 44,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            343,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 45,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            342,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 46,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            342,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 47,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            341,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 48,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            340,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 49,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            438,
+            340,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 50,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            438,
+            339,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 51,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            438,
+            339,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 52,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            438,
+            338,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 53,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            439,
+            337,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 54,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            439,
+            336,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 55,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": -0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            439,
+            335,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 56,
+          "lighting": "day",
+          "lane_center_px": 490.95,
+          "offset_m": -0.084,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            334,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 57,
+          "lighting": "day",
+          "lane_center_px": 501.73,
+          "offset_m": -0.168,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            448,
+            334,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 58,
+          "lighting": "day",
+          "lane_center_px": 512.2,
+          "offset_m": -0.248,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            452,
+            333,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 59,
+          "lighting": "day",
+          "lane_center_px": 522.2,
+          "offset_m": -0.325,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            456,
+            332,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 60,
+          "lighting": "day",
+          "lane_center_px": 531.59,
+          "offset_m": -0.398,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            460,
+            331,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 61,
+          "lighting": "day",
+          "lane_center_px": 540.22,
+          "offset_m": -0.464,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            463,
+            331,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 62,
+          "lighting": "day",
+          "lane_center_px": 547.97,
+          "offset_m": -0.524,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            466,
+            330,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 63,
+          "lighting": "day",
+          "lane_center_px": 554.74,
+          "offset_m": -0.576,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            469,
+            329,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 64,
+          "lighting": "day",
+          "lane_center_px": 560.41,
+          "offset_m": -0.62,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            471,
+            328,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 65,
+          "lighting": "day",
+          "lane_center_px": 564.91,
+          "offset_m": -0.655,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            473,
+            328,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 66,
+          "lighting": "day",
+          "lane_center_px": 568.17,
+          "offset_m": -0.68,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            474,
+            327,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 67,
+          "lighting": "day",
+          "lane_center_px": 570.15,
+          "offset_m": -0.695,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            475,
+            327,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 68,
+          "lighting": "day",
+          "lane_center_px": 570.81,
+          "offset_m": -0.7,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            475,
+            326,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 69,
+          "lighting": "day",
+          "lane_center_px": 570.15,
+          "offset_m": -0.695,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            475,
+            326,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 70,
+          "lighting": "day",
+          "lane_center_px": 568.17,
+          "offset_m": -0.68,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            475,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 71,
+          "lighting": "day",
+          "lane_center_px": 564.91,
+          "offset_m": -0.655,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            474,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 72,
+          "lighting": "day",
+          "lane_center_px": 560.41,
+          "offset_m": -0.62,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            472,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 73,
+          "lighting": "day",
+          "lane_center_px": 554.74,
+          "offset_m": -0.576,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            470,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 74,
+          "lighting": "day",
+          "lane_center_px": 547.97,
+          "offset_m": -0.524,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            468,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 75,
+          "lighting": "day",
+          "lane_center_px": 540.22,
+          "offset_m": -0.464,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            466,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 76,
+          "lighting": "day",
+          "lane_center_px": 531.59,
+          "offset_m": -0.398,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            463,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 77,
+          "lighting": "day",
+          "lane_center_px": 522.2,
+          "offset_m": -0.325,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            460,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 78,
+          "lighting": "day",
+          "lane_center_px": 512.2,
+          "offset_m": -0.248,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            457,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 79,
+          "lighting": "day",
+          "lane_center_px": 501.73,
+          "offset_m": -0.168,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            453,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 80,
+          "lighting": "day",
+          "lane_center_px": 490.95,
+          "offset_m": -0.084,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            450,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 81,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": -0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            446,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 82,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            446,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 83,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            446,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 84,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 85,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 86,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 87,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 88,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            326,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 89,
+          "lighting": "day",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            326,
+            76,
+            52
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "sample_02_ringroad_night.mp4",
+      "lighting": "night",
+      "width": 960,
+      "height": 540,
+      "fps": 25.0,
+      "num_frames": 90,
+      "frames": [
+        {
+          "frame_idx": 0,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            442,
+            338,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 1,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            442,
+            338,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 2,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            339,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 3,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            340,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 4,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            340,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 5,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            341,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 6,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            443,
+            341,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 7,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            342,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 8,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            343,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 9,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            344,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 10,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            344,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 11,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            345,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 12,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            346,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 13,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            346,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 14,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            347,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 15,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            347,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 16,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            348,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 17,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            348,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 18,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 19,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 20,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 21,
+          "lighting": "night",
+          "lane_center_px": 467.81,
+          "offset_m": 0.094,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            439,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 22,
+          "lighting": "night",
+          "lane_center_px": 455.82,
+          "offset_m": 0.186,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            433,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 23,
+          "lighting": "night",
+          "lane_center_px": 444.26,
+          "offset_m": 0.276,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            428,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 24,
+          "lighting": "night",
+          "lane_center_px": 433.3,
+          "offset_m": 0.36,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            423,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 25,
+          "lighting": "night",
+          "lane_center_px": 423.14,
+          "offset_m": 0.438,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            418,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 26,
+          "lighting": "night",
+          "lane_center_px": 413.95,
+          "offset_m": 0.509,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            414,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 27,
+          "lighting": "night",
+          "lane_center_px": 405.9,
+          "offset_m": 0.571,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            410,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 28,
+          "lighting": "night",
+          "lane_center_px": 399.11,
+          "offset_m": 0.624,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            406,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 29,
+          "lighting": "night",
+          "lane_center_px": 393.7,
+          "offset_m": 0.665,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            404,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 30,
+          "lighting": "night",
+          "lane_center_px": 389.78,
+          "offset_m": 0.695,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            401,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 31,
+          "lighting": "night",
+          "lane_center_px": 387.39,
+          "offset_m": 0.714,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            400,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 32,
+          "lighting": "night",
+          "lane_center_px": 386.59,
+          "offset_m": 0.72,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            399,
+            349,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 33,
+          "lighting": "night",
+          "lane_center_px": 387.39,
+          "offset_m": 0.714,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            400,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 34,
+          "lighting": "night",
+          "lane_center_px": 389.78,
+          "offset_m": 0.695,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            400,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 35,
+          "lighting": "night",
+          "lane_center_px": 393.7,
+          "offset_m": 0.665,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            402,
+            348,
+            79,
+            54
+          ]
+        },
+        {
+          "frame_idx": 36,
+          "lighting": "night",
+          "lane_center_px": 399.11,
+          "offset_m": 0.624,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            404,
+            348,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 37,
+          "lighting": "night",
+          "lane_center_px": 405.9,
+          "offset_m": 0.571,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            407,
+            348,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 38,
+          "lighting": "night",
+          "lane_center_px": 413.95,
+          "offset_m": 0.509,
+          "expected_departure": "RIGHT_DEPARTURE",
+          "vehicle_bbox": [
+            410,
+            347,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 39,
+          "lighting": "night",
+          "lane_center_px": 423.14,
+          "offset_m": 0.438,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            414,
+            347,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 40,
+          "lighting": "night",
+          "lane_center_px": 433.3,
+          "offset_m": 0.36,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            418,
+            346,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 41,
+          "lighting": "night",
+          "lane_center_px": 444.26,
+          "offset_m": 0.276,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            423,
+            345,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 42,
+          "lighting": "night",
+          "lane_center_px": 455.82,
+          "offset_m": 0.186,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            427,
+            345,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 43,
+          "lighting": "night",
+          "lane_center_px": 467.81,
+          "offset_m": 0.094,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            432,
+            344,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 44,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            343,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 45,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            342,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 46,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            342,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 47,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            341,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 48,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            437,
+            340,
+            78,
+            53
+          ]
+        },
+        {
+          "frame_idx": 49,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            438,
+            340,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 50,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            438,
+            339,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 51,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            438,
+            339,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 52,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            438,
+            338,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 53,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            439,
+            337,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 54,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            439,
+            336,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 55,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": -0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            439,
+            335,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 56,
+          "lighting": "night",
+          "lane_center_px": 490.95,
+          "offset_m": -0.084,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            334,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 57,
+          "lighting": "night",
+          "lane_center_px": 501.73,
+          "offset_m": -0.168,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            448,
+            334,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 58,
+          "lighting": "night",
+          "lane_center_px": 512.2,
+          "offset_m": -0.248,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            452,
+            333,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 59,
+          "lighting": "night",
+          "lane_center_px": 522.2,
+          "offset_m": -0.325,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            456,
+            332,
+            77,
+            52
+          ]
+        },
+        {
+          "frame_idx": 60,
+          "lighting": "night",
+          "lane_center_px": 531.59,
+          "offset_m": -0.398,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            460,
+            331,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 61,
+          "lighting": "night",
+          "lane_center_px": 540.22,
+          "offset_m": -0.464,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            463,
+            331,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 62,
+          "lighting": "night",
+          "lane_center_px": 547.97,
+          "offset_m": -0.524,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            466,
+            330,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 63,
+          "lighting": "night",
+          "lane_center_px": 554.74,
+          "offset_m": -0.576,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            469,
+            329,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 64,
+          "lighting": "night",
+          "lane_center_px": 560.41,
+          "offset_m": -0.62,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            471,
+            328,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 65,
+          "lighting": "night",
+          "lane_center_px": 564.91,
+          "offset_m": -0.655,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            473,
+            328,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 66,
+          "lighting": "night",
+          "lane_center_px": 568.17,
+          "offset_m": -0.68,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            474,
+            327,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 67,
+          "lighting": "night",
+          "lane_center_px": 570.15,
+          "offset_m": -0.695,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            475,
+            327,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 68,
+          "lighting": "night",
+          "lane_center_px": 570.81,
+          "offset_m": -0.7,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            475,
+            326,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 69,
+          "lighting": "night",
+          "lane_center_px": 570.15,
+          "offset_m": -0.695,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            475,
+            326,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 70,
+          "lighting": "night",
+          "lane_center_px": 568.17,
+          "offset_m": -0.68,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            475,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 71,
+          "lighting": "night",
+          "lane_center_px": 564.91,
+          "offset_m": -0.655,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            474,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 72,
+          "lighting": "night",
+          "lane_center_px": 560.41,
+          "offset_m": -0.62,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            472,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 73,
+          "lighting": "night",
+          "lane_center_px": 554.74,
+          "offset_m": -0.576,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            470,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 74,
+          "lighting": "night",
+          "lane_center_px": 547.97,
+          "offset_m": -0.524,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            468,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 75,
+          "lighting": "night",
+          "lane_center_px": 540.22,
+          "offset_m": -0.464,
+          "expected_departure": "LEFT_DEPARTURE",
+          "vehicle_bbox": [
+            466,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 76,
+          "lighting": "night",
+          "lane_center_px": 531.59,
+          "offset_m": -0.398,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            463,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 77,
+          "lighting": "night",
+          "lane_center_px": 522.2,
+          "offset_m": -0.325,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            460,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 78,
+          "lighting": "night",
+          "lane_center_px": 512.2,
+          "offset_m": -0.248,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            457,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 79,
+          "lighting": "night",
+          "lane_center_px": 501.73,
+          "offset_m": -0.168,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            453,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 80,
+          "lighting": "night",
+          "lane_center_px": 490.95,
+          "offset_m": -0.084,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            450,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 81,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": -0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            446,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 82,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            446,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 83,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            446,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 84,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            324,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 85,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 86,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 87,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            445,
+            325,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 88,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            326,
+            76,
+            52
+          ]
+        },
+        {
+          "frame_idx": 89,
+          "lighting": "night",
+          "lane_center_px": 480.0,
+          "offset_m": 0.0,
+          "expected_departure": "CENTERED",
+          "vehicle_bbox": [
+            444,
+            326,
+            76,
+            52
+          ]
+        }
+      ]
+    }
+  ]
+}

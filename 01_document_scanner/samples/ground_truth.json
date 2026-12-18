@@ -1,0 +1,65 @@
+{
+  "sample_01_textbook_page.png": {
+    "corners": [
+      [
+        295,
+        110
+      ],
+      [
+        835,
+        145
+      ],
+      [
+        945,
+        790
+      ],
+      [
+        205,
+        745
+      ]
+    ],
+    "shadow": false
+  },
+  "sample_02_id_card.png": {
+    "corners": [
+      [
+        250,
+        240
+      ],
+      [
+        925,
+        165
+      ],
+      [
+        980,
+        625
+      ],
+      [
+        210,
+        695
+      ]
+    ],
+    "shadow": false
+  },
+  "sample_03_shadow_document.png": {
+    "corners": [
+      [
+        275,
+        130
+      ],
+      [
+        820,
+        95
+      ],
+      [
+        935,
+        775
+      ],
+      [
+        235,
+        815
+      ]
+    ],
+    "shadow": true
+  }
+}

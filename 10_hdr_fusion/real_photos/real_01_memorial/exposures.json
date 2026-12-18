@@ -1,0 +1,22 @@
+[
+  {
+    "file": "memorial10.png",
+    "exposure_s": 0.03125
+  },
+  {
+    "file": "memorial08.png",
+    "exposure_s": 0.125
+  },
+  {
+    "file": "memorial06.png",
+    "exposure_s": 0.5
+  },
+  {
+    "file": "memorial04.png",
+    "exposure_s": 2.0
+  },
+  {
+    "file": "memorial02.png",
+    "exposure_s": 8.0
+  }
+]

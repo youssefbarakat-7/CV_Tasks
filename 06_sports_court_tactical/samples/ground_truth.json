@@ -1,0 +1,128 @@
+{
+  "sample_01_futsal_broadcast.png": {
+    "court_type": "futsal",
+    "corners": [
+      [
+        255.0,
+        195.0
+      ],
+      [
+        1035.0,
+        195.0
+      ],
+      [
+        1190.0,
+        585.0
+      ],
+      [
+        100.0,
+        585.0
+      ]
+    ],
+    "points": [
+      {
+        "label": "P1",
+        "kind": "player",
+        "x": 439.3,
+        "y": 303.5,
+        "gt_x_m": 10.5,
+        "gt_y_m": 7.0
+      },
+      {
+        "label": "P2",
+        "kind": "player",
+        "x": 597.6,
+        "y": 407.1,
+        "gt_x_m": 18.0,
+        "gt_y_m": 12.5
+      },
+      {
+        "label": "P3",
+        "kind": "player",
+        "x": 804.9,
+        "y": 286.5,
+        "gt_x_m": 27.5,
+        "gt_y_m": 6.0
+      },
+      {
+        "label": "P4",
+        "kind": "player",
+        "x": 958.7,
+        "y": 428.1,
+        "gt_x_m": 33.0,
+        "gt_y_m": 13.5
+      },
+      {
+        "label": "Ball",
+        "kind": "ball",
+        "x": 678.8,
+        "y": 348.3,
+        "gt_x_m": 21.5,
+        "gt_y_m": 9.5
+      }
+    ]
+  },
+  "sample_02_basketball_stands.png": {
+    "court_type": "basketball",
+    "corners": [
+      [
+        295.0,
+        175.0
+      ],
+      [
+        1065.0,
+        220.0
+      ],
+      [
+        1155.0,
+        610.0
+      ],
+      [
+        125.0,
+        545.0
+      ]
+    ],
+    "points": [
+      {
+        "label": "P1",
+        "kind": "player",
+        "x": 436.6,
+        "y": 275.7,
+        "gt_x_m": 6.2,
+        "gt_y_m": 4.5
+      },
+      {
+        "label": "P2",
+        "kind": "player",
+        "x": 586.5,
+        "y": 426.8,
+        "gt_x_m": 12.0,
+        "gt_y_m": 10.2
+      },
+      {
+        "label": "P3",
+        "kind": "player",
+        "x": 865.9,
+        "y": 372.3,
+        "gt_x_m": 20.5,
+        "gt_y_m": 7.5
+      },
+      {
+        "label": "P4",
+        "kind": "player",
+        "x": 989.5,
+        "y": 473.8,
+        "gt_x_m": 24.0,
+        "gt_y_m": 11.0
+      },
+      {
+        "label": "Ball",
+        "kind": "ball",
+        "x": 818.2,
+        "y": 362.3,
+        "gt_x_m": 19.0,
+        "gt_y_m": 7.2
+      }
+    ]
+  }
+}

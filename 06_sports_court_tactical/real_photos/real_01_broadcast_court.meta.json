@@ -1,0 +1,8 @@
+{
+  "court_type": "tennis",
+  "points": [
+    {"label": "Near", "kind": "player", "x": 1270, "y": 1280},
+    {"label": "Far", "kind": "player", "x": 1210, "y": 495},
+    {"label": "Ball", "kind": "ball", "x": 995, "y": 515}
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "set_name": "real_01_budapest",
+      "frames_input": 4,
+      "frames_stitched": 4,
+      "feature": "sift",
+      "blend": "multiband",
+      "auto_order": true,
+      "ordered_files": [
+        "budapest4.jpg",
+        "budapest1.jpg",
+        "budapest2.jpg",
+        "budapest3.jpg"
+      ],
+      "anchor_file": "budapest2.jpg",
+      "avg_inliers": 429.3,
+      "output_width": 2037,
+      "output_height": 1020,
+      "pairs": [
+        {
+          "left": "budapest4.jpg",
+          "right": "budapest1.jpg",
+          "inliers": 504
+        },
+        {
+          "left": "budapest1.jpg",
+          "right": "budapest2.jpg",
+          "inliers": 241
+        },
+        {
+          "left": "budapest2.jpg",
+          "right": "budapest3.jpg",
+          "inliers": 543
+        }
+      ]
+    },
+    {
+      "set_name": "real_02_campus",
+      "frames_input": 3,
+      "frames_stitched": 3,
+      "feature": "sift",
+      "blend": "multiband",
+      "auto_order": true,
+      "ordered_files": [
+        "a1.png",
+        "a2.png",
+        "a3.png"
+      ],
+      "anchor_file": "a2.png",
+      "avg_inliers": 744.5,
+      "output_width": 1167,
+      "output_height": 912,
+      "pairs": [
+        {
+          "left": "a1.png",
+          "right": "a2.png",
+          "inliers": 755
+        },
+        {
+          "left": "a2.png",
+          "right": "a3.png",
+          "inliers": 734
+        }
+      ]
+    }
+  ]
+}

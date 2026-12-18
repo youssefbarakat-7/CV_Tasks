@@ -1,0 +1,35 @@
+{
+  "court_type": "futsal",
+  "points": [
+    {
+      "label": "P1",
+      "kind": "player",
+      "x": 439.3,
+      "y": 303.5
+    },
+    {
+      "label": "P2",
+      "kind": "player",
+      "x": 597.6,
+      "y": 407.1
+    },
+    {
+      "label": "P3",
+      "kind": "player",
+      "x": 804.9,
+      "y": 286.5
+    },
+    {
+      "label": "P4",
+      "kind": "player",
+      "x": 958.7,
+      "y": 428.1
+    },
+    {
+      "label": "Ball",
+      "kind": "ball",
+      "x": 678.8,
+      "y": 348.3
+    }
+  ]
+}

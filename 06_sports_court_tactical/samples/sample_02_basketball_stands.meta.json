@@ -1,0 +1,35 @@
+{
+  "court_type": "basketball",
+  "points": [
+    {
+      "label": "P1",
+      "kind": "player",
+      "x": 436.6,
+      "y": 275.7
+    },
+    {
+      "label": "P2",
+      "kind": "player",
+      "x": 586.5,
+      "y": 426.8
+    },
+    {
+      "label": "P3",
+      "kind": "player",
+      "x": 865.9,
+      "y": 372.3
+    },
+    {
+      "label": "P4",
+      "kind": "player",
+      "x": 989.5,
+      "y": 473.8
+    },
+    {
+      "label": "Ball",
+      "kind": "ball",
+      "x": 818.2,
+      "y": 362.3
+    }
+  ]
+}

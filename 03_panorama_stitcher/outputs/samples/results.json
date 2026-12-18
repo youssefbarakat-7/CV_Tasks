@@ -1,0 +1,74 @@
+{
+  "results": [
+    {
+      "set_name": "sample_01_giza_skyline",
+      "frames_input": 4,
+      "frames_stitched": 4,
+      "feature": "sift",
+      "blend": "multiband",
+      "auto_order": true,
+      "ordered_files": [
+        "frame_01.png",
+        "frame_02.png",
+        "frame_03.png",
+        "frame_04.png"
+      ],
+      "anchor_file": "frame_03.png",
+      "avg_inliers": 136.3,
+      "output_width": 2492,
+      "output_height": 646,
+      "pairs": [
+        {
+          "left": "frame_01.png",
+          "right": "frame_02.png",
+          "inliers": 176
+        },
+        {
+          "left": "frame_02.png",
+          "right": "frame_03.png",
+          "inliers": 120
+        },
+        {
+          "left": "frame_03.png",
+          "right": "frame_04.png",
+          "inliers": 113
+        }
+      ]
+    },
+    {
+      "set_name": "sample_02_scrambled",
+      "frames_input": 4,
+      "frames_stitched": 4,
+      "feature": "sift",
+      "blend": "multiband",
+      "auto_order": true,
+      "ordered_files": [
+        "shot_B.png",
+        "shot_D.png",
+        "shot_A.png",
+        "shot_C.png"
+      ],
+      "anchor_file": "shot_A.png",
+      "avg_inliers": 135.0,
+      "output_width": 2485,
+      "output_height": 644,
+      "pairs": [
+        {
+          "left": "shot_B.png",
+          "right": "shot_D.png",
+          "inliers": 176
+        },
+        {
+          "left": "shot_D.png",
+          "right": "shot_A.png",
+          "inliers": 116
+        },
+        {
+          "left": "shot_A.png",
+          "right": "shot_C.png",
+          "inliers": 113
+        }
+      ]
+    }
+  ]
+}

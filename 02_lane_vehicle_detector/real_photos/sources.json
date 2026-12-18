@@ -1,0 +1,50 @@
+{
+  "assets": [
+    {
+      "filename": "real_01_solidWhiteRight.mp4",
+      "url": "https://raw.githubusercontent.com/udacity/CarND-LaneLines-P1/master/test_videos/solidWhiteRight.mp4",
+      "license": "MIT",
+      "source": "udacity/CarND-LaneLines-P1",
+      "lighting": "day",
+      "notes": "Daytime US highway dashcam clip with solid right white line and dashed left white line.",
+      "width": 960,
+      "height": 540,
+      "fps": 25.0,
+      "frames": 221
+    },
+    {
+      "filename": "real_02_solidYellowLeft.mp4",
+      "url": "https://raw.githubusercontent.com/udacity/CarND-LaneLines-P1/master/test_videos/solidYellowLeft.mp4",
+      "license": "MIT",
+      "source": "udacity/CarND-LaneLines-P1",
+      "lighting": "day",
+      "notes": "Daytime highway dashcam clip with solid yellow left lane and traffic ahead.",
+      "width": 960,
+      "height": 540,
+      "fps": 25.0,
+      "frames": 681
+    },
+    {
+      "filename": "real_03_night_drive.mp4",
+      "url": "https://raw.githubusercontent.com/Praveen1098/Lane_Detection/main/Data/Input_3.mp4",
+      "license": "BSD-2-Clause",
+      "source": "Praveen1098/Lane_Detection",
+      "lighting": "night",
+      "notes": "Real nighttime driving dashcam footage.",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "frames": 619
+    },
+    {
+      "filename": "real_04_whiteCarLaneSwitch.jpg",
+      "url": "https://raw.githubusercontent.com/udacity/CarND-LaneLines-P1/master/test_images/whiteCarLaneSwitch.jpg",
+      "license": "MIT",
+      "source": "udacity/CarND-LaneLines-P1",
+      "lighting": "day",
+      "notes": "Real dashcam frame showing a white car changing lanes ahead.",
+      "width": 960,
+      "height": 540
+    }
+  ]
+}
